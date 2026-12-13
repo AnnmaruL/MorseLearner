@@ -1,0 +1,6 @@
+{
+  "name": "MorseKeybr",
+  "description": "Adaptive Morse code typing and keying trainer using Keybr-style spaced phonetic word generation and per-letter speed telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
